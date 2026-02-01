@@ -302,7 +302,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ivf-medication-system"
+name = "ivf-ai-medication-service"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

@@ -2,6 +2,7 @@ from typing import Dict
 from app.models.base import MLModel
 from app.models.wrappers.simple import StartingDosePredictor, OHSSRiskPredictor
 from app.logic.pipelines import CascadingDoseAdjustment, AgeBasedStrategy
+from app.logic.trigger import TriggerOptimizer
 
 class ModelRegistry:
     _models: Dict[str, MLModel] = {}
@@ -15,6 +16,7 @@ class ModelRegistry:
             "ohss_risk": OHSSRiskPredictor(),
             "dose_adjustment": CascadingDoseAdjustment(),
             "start_dose_age_routed": AgeBasedStrategy(),
+            "trigger_optimizer": TriggerOptimizer(),
         }
 
         for name, model in models.items():
