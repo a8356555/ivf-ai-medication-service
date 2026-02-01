@@ -3,6 +3,7 @@ from app.models.base import MLModel
 from app.models.wrappers.simple import StartingDosePredictor, OHSSRiskPredictor
 from app.logic.pipelines import CascadingDoseAdjustment, AgeBasedStrategy
 from app.logic.trigger import TriggerOptimizer
+from app.logic.scheduling import AppointmentScheduler
 
 class ModelRegistry:
     _models: Dict[str, MLModel] = {}
@@ -17,6 +18,7 @@ class ModelRegistry:
             "dose_adjustment": CascadingDoseAdjustment(),
             "start_dose_age_routed": AgeBasedStrategy(),
             "trigger_optimizer": TriggerOptimizer(),
+            "appointment_scheduler": AppointmentScheduler(),
         }
 
         for name, model in models.items():
