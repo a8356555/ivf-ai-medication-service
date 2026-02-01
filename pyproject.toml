@@ -1,5 +1,5 @@
 [project]
-name = "ivf-medication-system"
+name = "ivf-ai-medication-service"
 version = "0.1.0"
 description = "IVF Medication Prediction System Backend"
 readme = "README.md"

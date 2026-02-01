@@ -1,4 +1,4 @@
-# IVF Medication Prediction System
+# IVF AI Medication Service
 
 Backend service for predicting IVF medication endpoints using Machine Learning.
 
