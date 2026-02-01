@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Brain Artifacts (if you want to ignore them, though user might want them)
+# For now, I'll assume we track them if they are in the project dir, but they are in ~/.gemini/antigravity/brain so they are outside this repo.
